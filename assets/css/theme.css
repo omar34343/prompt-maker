@@ -9,13 +9,13 @@
   --font:"IBM Plex Sans Arabic",Tahoma,system-ui,sans-serif;
 
   /* لون العلامة الرئيسي: الأزرار والروابط والتحديد */
-  --acc:light-dark(#1d2bd8,#8f99ff);
+  --acc:light-dark(#1a56db,#7fb0ff);
   /* لون النص فوق لون العلامة */
-  --accInk:light-dark(#ffffff,#0d0e18);
+  --accInk:light-dark(#ffffff,#0b1530);
   /* الشريط العريض أعلى كل صفحة */
-  --band:light-dark(#1d2bd8,#151a5e);
+  --band:light-dark(#1a56db,#0f2350);
   /* خلفية خفيفة للعناصر المحددة */
-  --tint:light-dark(#e6e9ff,#262c6a);
+  --tint:light-dark(#e3edff,#1b2c55);
 
   /* الخلفيات والنصوص */
   --bg:light-dark(#ffffff,#0d0e18);      /* خلفية الصفحة */

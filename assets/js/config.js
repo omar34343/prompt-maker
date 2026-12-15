@@ -5,8 +5,8 @@
 
 /* اسم الموقع ووصفه */
 const SITE = {
-  name: "صانع البرومبت",
-  tagline: "حوّل أفكارك إلى برومبتات احترافية",
+  name: "صناعة البرومبت",  nameEn: "Prompt Craft",
+  tagline: "حوّل أفكارك إلى برومبتات احترافية",  taglineEn: "Turn your ideas into professional prompts",
 };
 
 /* أنواع المهام في مولد البرومبت: ["معرّف بالإنجليزي", "الاسم الظاهر"] */
@@ -31,7 +31,7 @@ const ILIGHT=["ساعة ذهبية","إضاءة استوديو","ليلي نيو
 const GEX=[["خطة مذاكرة","أبغى خطة مذاكرة لاختبار الفيزياء بعد ١٠ أيام، وقتي ساعتين يومياً وضعيف في الكهرباء","study"],["صفحة ويب","أبي كود صفحة تسجيل دخول بسيطة وجميلة بـ HTML و CSS تدعم العربي","code"],["إعلان متجر","اكتب لي إعلان انستقرام لمتجر عطور جديد يستهدف الشباب","business"],["مساعد خاص","أبي مساعد يرد على أسئلة عملاء مطعمي عن المنيو والحجز بلطف","agent"]];
 
 /* أزرار التحسين السريع */
-const REFINE=["أقصر","أكثر تفصيلاً","أضف أمثلة","أضف معايير تقييم للنتيجة","ترجمه للإنجليزية","املأ المتغيرات بقيم مقترحة"];
+const REFINE=["أقصر","أكثر تفصيلاً","أضف أمثلة","أضف معايير تقييم للنتيجة","ترجمه للغة الأخرى","املأ المتغيرات بقيم مقترحة"];
 
 /* مكتبة القوالب: ["التصنيف", "اسم القالب", "نص القالب"]
    كل كلمة بين [أقواس مربعة] تتحول تلقائياً إلى خانة يعبئها المستخدم.
@@ -48,4 +48,27 @@ const LIB=[
 ["تحليل","تحليل SWOT","أنت مستشار استراتيجي.\n\n## السياق\n[وصف المشروع أو الشركة]\n\n## المهمة\nأجرِ تحليل SWOT دقيقاً، ثم استخرج 3 استراتيجيات عملية من تقاطع العناصر.\n\n## شكل المخرجات\nجدول 2×2 ثم الاستراتيجيات مرقمة مع أول خطوة لكل منها."],
 ["صور","صورة منتج إعلانية","Professional product photography of [المنتج], placed on [السطح], [الخلفية] background, soft [الإضاءة] lighting, shallow depth of field, 85mm lens, high detail, commercial advertising style --ar [النسبة] --style raw"],
 ["مساعد","تعليمات نظام لمساعد ذكي","أنت [اسم المساعد]، مساعد [مجال العمل] لدى [اسم الجهة].\n\n## مهمتك\n[ما يفعله المساعد]\n\n## أسلوبك\n- نبرة [النبرة].\n- ردود قصيرة وواضحة.\n\n## القواعد\n- إذا لم تعرف الإجابة قل ذلك واقترح التواصل مع [جهة التواصل].\n- لا تشارك معلومات خارج نطاق [النطاق]."]
+];
+
+/* نماذج الفيديو وأساليبه */
+const VMODELS=["Veo","Kling","Seedance","Sora","Runway","أي نموذج"];
+const VSTYLE=["سينمائي","واقعي","إعلان تجاري","وثائقي","أنمي","تايم لابس","حركة بطيئة"];
+const VCAM=["ثابتة","تتبع","درون من الأعلى","تقريب بطيء","كاميرا محمولة","دوران حول العنصر"];
+/* أساليب إعادة الصياغة */
+const HTONES=["طبيعي","ودّي","رسمي","مختصر","قصصي"];
+
+/* ===== English versions (shown when the interface is English) ===== */
+const GEX_EN=[["Study plan","I need a physics study plan for an exam in 10 days, I have 2 hours a day and I'm weak in electricity","study"],["Web page","Give me code for a simple, beautiful login page in HTML and CSS","code"],["Store ad","Write an Instagram ad for a new perfume store targeting young people","business"],["Custom assistant","I want an assistant that answers my restaurant customers' questions about the menu and bookings politely","agent"]];
+const LIB_EN=[
+["Education","Explain a lesson at any level","You are an expert [subject] teacher explaining to [grade level] students.\n\n## Task\nExplain the lesson \"[lesson title]\" in a simple, engaging way.\n\n## Steps\n1. Start with a question or real-life situation that sparks curiosity.\n2. Explain the core idea in 3 points.\n3. Give two worked examples step by step.\n4. End with 3 assessment questions with answers.\n\n## Constraints\n- Use language suitable for the student's age.\n- Do not exceed [word count] words."],
+["Education","Quran memorization review plan","You are an experienced Quran memorization supervisor.\n\n## Context\nThe student has memorized [amount memorized] and has [daily time] per day for review and memorization.\n\n## Task\nCreate a weekly plan balancing new memorization, recent review, and older review.\n\n## Output format\nA table by day: New memorization | Recent review | Older review | Motivational note."],
+["Business","Product marketing plan","You are a professional digital marketer in the [country] market.\n\n## Context\nProduct: [product name and description]\nAudience: [target audience]\nBudget: [budget]\n\n## Task\nCreate a marketing plan for [duration] covering channels, key messages, a content calendar, and KPIs.\n\n## Output format\nA channel table, then a weekly timeline, then 5 KPIs."],
+["Business","Professional customer reply","You are a customer service lead at [company name] with a [tone] tone.\n\nCustomer message:\n\"\"\"[customer message]\"\"\"\n\n## Task\nWrite a reply that acknowledges the issue, offers a clear solution, and retains the customer.\n\n## Constraints\n- Under 120 words.\n- Do not promise anything that cannot be delivered."],
+["Coding","Code review","You are a senior software engineer specializing in [language or framework].\n\n## Task\nReview the following code for bugs, security, performance, and readability.\n\n```\n[code]\n```\n\n## Output format\n1. Two-line summary.\n2. Issues table: Line | Issue | Severity | Fix.\n3. The full improved version."],
+["Coding","Build a web page","You are a professional front-end developer.\n\n## Task\nBuild a [page type] page as a single HTML file with CSS and JavaScript.\n\n## Requirements\n- Responsive on mobile.\n- Colors: [colors].\n- Sections: [required sections].\n\n## Constraints\n- No external libraries.\n- SVG icons instead of emoji."],
+["Writing","SEO article","You are an expert content writer in [field].\n\n## Task\nWrite an article titled \"[title]\" targeting the keyword \"[keyword]\".\n\n## Structure\nEngaging intro, 4-6 subheadings, practical examples, conclusion with a call to action.\n\n## Constraints\n- Length: [word count] words.\n- [tone] tone.\n- Add a meta description under 155 characters."],
+["Writing","Social media post","You are a content creator for [platform].\n\n## Task\nWrite 3 different versions of a post about [topic] targeting [audience].\n\n## For each version\n- A strong first-line hook.\n- Short body.\n- A call to action.\n- 5 relevant hashtags."],
+["Analysis","SWOT analysis","You are a strategy consultant.\n\n## Context\n[description of the project or company]\n\n## Task\nRun a precise SWOT analysis, then derive 3 practical strategies from the intersections.\n\n## Output format\nA 2x2 table, then numbered strategies with a first step for each."],
+["Images","Product ad photo","Professional product photography of [product], placed on [surface], [background] background, soft [lighting] lighting, shallow depth of field, 85mm lens, high detail, commercial advertising style --ar [ratio] --style raw"],
+["Assistant","System prompt for an assistant","You are [assistant name], a [field] assistant at [organization].\n\n## Your job\n[what the assistant does]\n\n## Style\n- [tone] tone.\n- Short, clear replies.\n\n## Rules\n- If you don't know the answer, say so and suggest contacting [contact].\n- Do not share information outside [scope]."]
 ];
