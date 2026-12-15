@@ -1,0 +1,20 @@
+{
+ "name": "صانع البرومبت",
+ "short_name": "البرومبت",
+ "description": "حوّل أفكارك إلى برومبتات احترافية",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d2bd8",
+ "icons": [
+  {
+   "src": "assets/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}

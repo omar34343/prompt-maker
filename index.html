@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://api.anthropic.com https://generativelanguage.googleapis.com https://api.openai.com; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>صانع البرومبت | حوّل أفكارك إلى برومبتات احترافية</title>
+<meta name="description" content="منصة عربية مجانية تحوّل أفكارك إلى برومبتات احترافية، وتولد برومبتات الصور، وتفحص جودة البرومبت، وتولد أفكاراً مبتكرة.">
+<meta property="og:title" content="صانع البرومبت">
+<meta property="og:description" content="حوّل أفكارك إلى برومبتات احترافية لأي نموذج ذكاء اصطناعي.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d2bd8">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/theme.css?v=1">
+<link rel="stylesheet" href="assets/css/app.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-logo" viewBox="0 0 24 24"><path d="M4 5h11l5 5v9H4z"/><path d="M15 5v5h5M8 13h4M8 16h7"/><path d="M17 2l.7 1.6L19.3 4.3 17.7 5 17 6.6 16.3 5 14.7 4.3 16.3 3.6z"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2.1 5.4L19.5 10.5 14.1 12.6 12 18l-2.1-5.4L4.5 10.5 9.9 8.4z"/><path d="M19 16l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></symbol>
+<symbol id="i-hist" viewBox="0 0 24 24"><path d="M3 12a9 9 0 103-6.7"/><path d="M3 4v5h5M12 8v4l3 2"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0012 3z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 21V5M8 7h7"/></symbol>
+<symbol id="i-finger" viewBox="0 0 24 24"><path d="M12 11v3M8 8a5 5 0 018 1v4c0 2-.5 4-1.5 6M5 12c0-4 3-7 7-7M9 13c0 3-.5 5-1.5 7M12 17c0 1.5-.3 3-1 4"/></symbol>
+<symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0zM8 21h8"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+</svg>
+
+<header>
+<div class="wrap hrow">
+<a class="brand" href="#generate"><span class="mk"><svg class="ico"><use href="#i-logo"/></svg></span><span class="siteName">صانع البرومبت</span></a>
+<span class="priv-pill"><svg class="ico" style="width:16px;height:16px"><use href="#i-shield"/></svg>بياناتك على جهازك فقط</span>
+</div>
+<nav class="wrap tabs" id="tabs" aria-label="الأدوات"></nav>
+</header>
+
+
+<!-- GENERATE -->
+<section data-v="generate" hidden>
+<div class="band"><div class="wrap"><h1>اكتب فكرتك بحرية، واحصل على برومبت احترافي</h1><p>بكلماتك العادية، بالعامية أو الفصحى. نبني لك أمراً منظماً بدور وسياق وخطوات وقيود وشكل مخرجات، مضبوطاً على النموذج الذي تختاره.</p></div></div>
+<main class="wrap two view">
+<div class="card">
+<label class="lab" for="gIdea">فكرتك أو نصك</label>
+<div class="ta"><textarea id="gIdea" class="big" maxlength="2000" placeholder="مثال: أبغى خطة مذاكرة لاختبار الرياضيات بعد أسبوعين، عندي ساعتين يومياً وضعيف في الهندسة..."></textarea>
+<div class="tabar"><button class="ib mic" data-for="gIdea" hidden aria-label="إملاء صوتي"><svg class="ico"><use href="#i-mic"/></svg></button><button class="ib" data-clear="gIdea" aria-label="مسح"><svg class="ico"><use href="#i-x"/></svg></button><span class="cnt" data-cnt="gIdea">0/2000</span></div></div>
+<div class="ex" id="gEx"></div>
+<div class="grid2">
+<div><label class="lab" for="gType">نوع المهمة</label><select id="gType"></select></div>
+<div><label class="lab" for="gTarget">النموذج المستهدف</label><select id="gTarget"></select></div>
+<div><label class="lab" for="gTone">النبرة</label><select id="gTone"></select></div>
+<div><label class="lab" for="gLang">لغة البرومبت</label><select id="gLang"><option value="ar">العربية</option><option value="en">English</option><option value="en-ar">إنجليزي مع رد بالعربية</option><option value="same">نفس لغة المدخل</option></select></div>
+</div>
+<div class="seg" role="group" aria-label="مستوى التفصيل" id="gSeg">
+<button data-t="quick" aria-pressed="false"><svg class="ico"><use href="#i-bolt"/></svg>سريع</button>
+<button data-t="default" aria-pressed="true"><svg class="ico"><use href="#i-layers"/></svg>متقدم</button>
+<button data-t="complex" aria-pressed="false"><svg class="ico"><use href="#i-spark"/></svg>خبير</button>
+</div>
+<p class="hint" id="gSegHint"></p>
+<label class="fp"><input type="checkbox" class="useFp" checked>طبّق بصمتي الإبداعية <a href="#style">تعديل</a></label>
+<button class="go" id="gGo"><svg class="ico" style="width:22px;height:22px"><use href="#i-spark"/></svg>توليد البرومبت</button>
+<p class="hint aiNote" hidden></p>
+</div>
+<div class="card" id="gOut" data-title="البرومبت"></div>
+</main>
+</section>
+
+<!-- IMAGE -->
+<section data-v="image" hidden>
+<div class="band"><div class="wrap"><h1>برومبت صور دقيق، من وصف أو من صورة</h1><p>صف المشهد أو ارفع صورة تعجبك، واختر الأسلوب والإضاءة والنسبة. نكتب برومبتاً إنجليزياً جاهزاً للنموذج، مع شرحه بالعربية.</p></div></div>
+<main class="wrap two view">
+<div class="card">
+<div class="seg" role="group" aria-label="المصدر" id="iMode" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0">
+<button data-m="text" aria-pressed="true"><svg class="ico"><use href="#i-edit"/></svg>من وصف</button>
+<button data-m="photo" aria-pressed="false"><svg class="ico"><use href="#i-upload"/></svg>من صورة</button>
+</div>
+<div id="iText" style="margin-top:16px">
+<label class="lab" for="iIdea">صف الصورة</label>
+<div class="ta"><textarea id="iIdea" class="big" style="min-height:150px" maxlength="1500" placeholder="كوب قهوة عربية مع تمر على طاولة خشبية وقت الغروب، بخار خفيف يتصاعد"></textarea>
+<div class="tabar"><button class="ib mic" data-for="iIdea" hidden aria-label="إملاء صوتي"><svg class="ico"><use href="#i-mic"/></svg></button><span class="cnt" data-cnt="iIdea">0/1500</span></div></div>
+</div>
+<div id="iPhoto" hidden style="margin-top:16px">
+<label class="lab" for="iFile">ارفع صورة مرجعية</label>
+<label id="iDrop" style="display:grid;place-items:center;gap:8px;border:2px dashed var(--line);border-radius:16px;min-height:170px;cursor:pointer;color:var(--mut);text-align:center;padding:12px;overflow:hidden">
+<input type="file" id="iFile" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+<span id="iDropTxt"><svg class="ico" style="width:36px;height:36px;color:var(--acc)"><use href="#i-img"/></svg><br>اضغط لاختيار صورة أو اسحبها هنا</span>
+<img id="iPrev" alt="الصورة المرفوعة" hidden style="max-height:220px;max-width:100%;border-radius:10px">
+</label>
+<p class="hint" id="iPhotoNote">نحلل الصورة ونكتب برومبتاً يعيد إنتاج روحها: الموضوع والتكوين والإضاءة والأسلوب.</p>
+</div>
+<span class="lab" style="margin-top:16px">الأسلوب</span><div class="chips" id="iStyle" data-one="1"></div>
+<span class="lab" style="margin-top:14px">الإضاءة والمزاج</span><div class="chips" id="iLight" data-one="1"></div>
+<div class="grid2">
+<div><label class="lab" for="iModel">النموذج</label><select id="iModel"></select></div>
+<div><label class="lab" for="iAr">النسبة</label><select id="iAr"><option>1:1</option><option>16:9</option><option>9:16</option><option>4:5</option><option>3:2</option><option>21:9</option></select></div>
+</div>
+<button class="go" id="iGo"><svg class="ico" style="width:22px;height:22px"><use href="#i-img"/></svg>توليد برومبت الصورة</button>
+<p class="hint aiNote" hidden></p>
+</div>
+<div class="card" id="iOut" data-title="برومبت الصورة"></div>
+</main>
+</section>
+
+<!-- CHECK -->
+<section data-v="check" hidden>
+<div class="band"><div class="wrap"><h1>افحص برومبتك قبل أن تستخدمه</h1><p>الصق أي برومبت، وخذ درجة على خمسة معايير، مع نقاط القوة والضعف ونسخة محسّنة جاهزة.</p></div></div>
+<main class="wrap two view">
+<div class="card">
+<label class="lab" for="cIn">البرومبت المراد فحصه</label>
+<div class="ta"><textarea id="cIn" class="big" maxlength="6000" placeholder="الصق البرومبت هنا..."></textarea>
+<div class="tabar"><button class="ib" data-clear="cIn" aria-label="مسح"><svg class="ico"><use href="#i-x"/></svg></button><span class="cnt" data-cnt="cIn">0/6000</span></div></div>
+<div class="grid2"><div><label class="lab" for="cTarget">سيُستخدم مع</label><select id="cTarget"></select></div><div><label class="lab" for="cGoal">الهدف منه (اختياري)</label><input id="cGoal" class="inp" placeholder="مثال: خطة تسويق"></div></div>
+<button class="go" id="cGo"><svg class="ico" style="width:22px;height:22px"><use href="#i-shield"/></svg>افحص البرومبت</button>
+<p class="hint aiNote" hidden></p>
+</div>
+<div class="card" id="cOut"><div class="empty"><svg class="ico"><use href="#i-shield"/></svg><div>ستظهر هنا الدرجة والملاحظات والنسخة المحسّنة</div></div></div>
+</main>
+</section>
+
+<!-- IDEAS -->
+<section data-v="ideas" hidden>
+<div class="band"><div class="wrap"><h1>أعطِه هدفاً، ودعه يبتكر</h1><p>مولّد أفكار يحدد الغاية ويترك الحلول مفتوحة: يعيد صياغة المشكلة، يستلهم من مجالات بعيدة، ويقيّم كل فكرة بالابتكار وسهولة التطبيق.</p></div></div>
+<main class="wrap view">
+<div class="card">
+<div class="two">
+<div><label class="lab" for="dGoal">الهدف العام</label><textarea id="dGoal" class="inp" style="min-height:110px" placeholder="مثال: زيادة تفاعل طلاب حلقات التحفيظ مع المراجعة اليومية"></textarea></div>
+<div><label class="lab" for="dCtx">السياق والقيود الحقيقية (اختياري)</label><textarea id="dCtx" class="inp" style="min-height:110px" placeholder="الجمهور، الموارد، ما جُرّب سابقاً..."></textarea></div>
+</div>
+<div class="grid2">
+<div><label class="lab" for="dN">عدد الأفكار: <span id="dNv">6</span></label><input type="range" id="dN" min="3" max="10" value="6"></div>
+<div><label class="lab" for="dB">الجرأة: <span id="dBv"></span></label><input type="range" id="dB" min="1" max="3" value="2"></div>
+</div>
+<label class="fp"><input type="checkbox" class="useFp" checked>طبّق بصمتي الإبداعية</label>
+<button class="go" id="dGo"><svg class="ico" style="width:22px;height:22px"><use href="#i-bulb"/></svg>ولّد أفكاراً</button>
+<p class="hint aiNote" hidden></p>
+</div>
+<div id="dOut"></div>
+</main>
+</section>
+
+<!-- LIBRARY -->
+<section data-v="library" hidden>
+<div class="band"><div class="wrap"><h1>مكتبة قوالب جاهزة بمتغيرات</h1><p>اختر قالباً واملأ الخانات، ويتجمع البرومبت أمامك مباشرة. الخانات هي ما بين [الأقواس] في القالب، وتقدر تحفظ أي برومبت من السجل كقالب.</p></div></div>
+<main class="wrap view">
+<div class="card">
+<div class="chips" id="lCats" data-one="1"></div>
+<input id="lQ" class="inp" style="margin-top:12px" placeholder="ابحث في القوالب..." aria-label="بحث في القوالب">
+<div class="lib" id="lList"></div>
+</div>
+<div class="card" id="lFill" hidden style="margin-top:18px"></div>
+</main>
+</section>
+
+<!-- HISTORY -->
+<section data-v="history" hidden>
+<div class="band"><div class="wrap"><h1>سجل برومبتاتك</h1><p>كل ما تولّده يُحفظ هنا في متصفحك أنت فقط. ابحث، ميّز المفضلة، افتح، أو صدّر الكل.</p></div></div>
+<main class="wrap view">
+<div class="card">
+<div class="tb">
+<input id="hQ" class="inp" placeholder="ابحث في السجل..." aria-label="بحث في السجل">
+<select id="hK" aria-label="النوع"><option value="">كل الأنواع</option><option value="generate">نصي</option><option value="image">صور</option><option value="check">محسّن بالفحص</option><option value="library">من المكتبة</option></select>
+<button class="go2" id="hFav" aria-pressed="false"><svg class="ico"><use href="#i-star"/></svg>المفضلة</button>
+</div>
+<div class="tb" style="margin-top:10px">
+<button class="go2" id="hExpMd"><svg class="ico"><use href="#i-down"/></svg>تصدير Markdown</button>
+<button class="go2" id="hExpJs"><svg class="ico"><use href="#i-down"/></svg>تصدير JSON</button>
+<button class="go2" id="hWipe" style="margin-inline-start:auto;color:var(--warn);border-color:var(--warn)"><svg class="ico"><use href="#i-trash"/></svg><span>مسح الكل</span></button>
+</div>
+<p class="hint" id="hCount"></p>
+<div class="hl" id="hList"></div>
+</div>
+</main>
+</section>
+
+<!-- STYLE / FINGERPRINT -->
+<section data-v="style" hidden>
+<div class="band"><div class="wrap"><h1>بصمتك الإبداعية</h1><p>عرّفنا بك مرة واحدة: مجالك وأسلوبك وما تحرص عليه دائماً. نطبّقها تلقائياً على البرومبتات والأفكار، وتقدر توقفها لأي طلب.</p></div></div>
+<main class="wrap two view">
+<div class="card">
+<div style="display:grid;gap:14px">
+<div><label class="lab" for="sWho">من أنت وما مجالك؟</label><input id="sWho" class="inp" placeholder="مثال: معلم قرآن ومطور ويب هاوٍ"></div>
+<div><label class="lab" for="sAud">جمهورك المعتاد</label><input id="sAud" class="inp" placeholder="مثال: طلاب المرحلة المتوسطة"></div>
+<div><label class="lab" for="sTone">أسلوبك المفضل</label><input id="sTone" class="inp" placeholder="مثال: واضح، عملي، بأمثلة من الواقع"></div>
+<div><label class="lab" for="sAlways">احرص دائماً على</label><textarea id="sAlways" class="inp" placeholder="مثال: خطوات مرقمة، جداول عند المقارنة، ردود بالعربية الفصحى"></textarea></div>
+<div><label class="lab" for="sNever">تجنّب دائماً</label><textarea id="sNever" class="inp" placeholder="مثال: الإطالة، المصطلحات المعقدة بدون شرح"></textarea></div>
+</div>
+<button class="go" id="sSave"><svg class="ico" style="width:22px;height:22px"><use href="#i-check"/></svg>احفظ بصمتي</button>
+<p class="hint">تُحفظ في هذا المتصفح فقط.</p>
+</div>
+<div class="card">
+<h2 style="font-size:22px">كيف ستبدو للنموذج</h2>
+<div class="prevBox" id="sPrev" style="margin-top:14px"></div>
+<div class="note">تُضاف هذه البصمة كتعليمات للنموذج عند كل توليد مفعّل فيه خيار "طبّق بصمتي الإبداعية"، فلا تحتاج تكرار تفاصيلك في كل مرة.</div>
+</div>
+</main>
+</section>
+
+
+<!-- SETTINGS -->
+<section data-v="settings" hidden>
+<div class="band"><div class="wrap"><h1>الإعدادات</h1><p>اربط الموقع بنموذج ذكاء اصطناعي بمفتاحك الخاص. المفتاح يبقى في متصفحك ويُرسل مباشرة للمزود فقط.</p></div></div>
+<main class="wrap two view">
+<div class="card">
+<h2 style="font-size:22px">مزود الذكاء الاصطناعي</h2>
+<div class="prov" id="sProv" role="radiogroup" aria-label="المزود" style="margin-top:14px"></div>
+<label class="lab" for="kIn" style="margin-top:18px">مفتاح API</label>
+<div class="keyrow"><input id="kIn" class="inp" type="password" autocomplete="off" spellcheck="false"><button class="ib" id="kShow" aria-label="إظهار المفتاح"><svg class="ico"><use href="#i-eye"/></svg></button></div>
+<p class="hint"><a id="kLink" href="#" target="_blank" rel="noopener" style="color:var(--acc);font-weight:600"></a></p>
+<ol class="steps" id="kHelp"></ol>
+<label class="fp"><input type="checkbox" id="kRemember" checked>تذكّر المفتاح في هذا الجهاز (ألغِه على الأجهزة المشتركة)</label>
+<details class="sub"><summary class="lab" style="cursor:pointer;margin:0">النماذج المستخدمة (متقدم)</summary>
+<p class="hint">غيّرها فقط إن أعلن المزود عن أسماء جديدة.</p>
+<div class="models" style="margin-top:10px">
+<div><label class="lab" for="m-quick">سريع</label><input id="m-quick" class="inp"></div>
+<div><label class="lab" for="m-default">متقدم</label><input id="m-default" class="inp"></div>
+<div><label class="lab" for="m-complex">خبير</label><input id="m-complex" class="inp"></div>
+</div><button class="go2" id="mReset" style="margin-top:10px">استعادة الافتراضي</button></details>
+<button class="go" id="kSave"><svg class="ico" style="width:22px;height:22px"><use href="#i-check"/></svg>احفظ واختبر الاتصال</button>
+<div id="kStatus" aria-live="polite"></div>
+<button class="go2" id="kDel" style="margin-top:12px;color:var(--warn);border-color:var(--warn)"><svg class="ico"><use href="#i-trash"/></svg>احذف المفتاح</button>
+</div>
+<div style="display:grid;gap:18px">
+<div class="card">
+<h2 style="font-size:22px">المظهر</h2>
+<label class="lab" for="sTheme" style="margin-top:14px">الوضع</label>
+<select id="sTheme"><option value="auto">تلقائي حسب الجهاز</option><option value="light">فاتح</option><option value="dark">داكن</option></select>
+</div>
+<div class="card">
+<h2 style="font-size:22px">النسخ الاحتياطي</h2>
+<p class="hint" style="font-size:15px">السجل والقوالب والبصمة محفوظة في هذا المتصفح فقط. صدّرها لتنقلها لجهاز آخر.</p>
+<div class="tb" style="margin-top:12px">
+<button class="go2" id="bExp"><svg class="ico"><use href="#i-down"/></svg>تصدير نسخة</button>
+<label class="go2" style="cursor:pointer"><svg class="ico"><use href="#i-upload"/></svg>استعادة نسخة<input type="file" id="bImp" accept="application/json,.json" hidden></label>
+</div>
+<button class="go2" id="bWipe" style="margin-top:12px;color:var(--warn);border-color:var(--warn)"><svg class="ico"><use href="#i-trash"/></svg><span>احذف كل بياناتي من هذا الجهاز</span></button>
+</div>
+<div class="card">
+<h2 style="font-size:22px">الخصوصية</h2>
+<ul class="lst" style="color:var(--mut)">
+<li>لا يوجد خادم لهذا الموقع؛ كله يعمل في متصفحك.</li>
+<li>نصوصك تُرسل فقط لمزود الذكاء الاصطناعي الذي اخترته، بمفتاحك.</li>
+<li>لا تحليلات ولا ملفات تتبع.</li>
+</ul>
+</div>
+</div>
+</main>
+</section>
+
+<section class="wrap how" id="howSec">
+<h2>تشريح البرومبت الاحترافي</h2>
+<div class="anat" aria-label="مكونات البرومبت الاحترافي">
+<div><span class="bar" style="width:22%">الدور</span><small>من يكون النموذج: خبير، معلم، مبرمج</small></div>
+<div><span class="bar" style="width:38%">السياق</span><small>الخلفية والجمهور والهدف</small></div>
+<div><span class="bar" style="width:55%">المهمة والخطوات</span><small>المطلوب بالترتيب</small></div>
+<div><span class="bar" style="width:30%">القيود</span><small>الطول والأسلوب وما يُتجنب</small></div>
+<div><span class="bar" style="width:44%">شكل المخرجات</span><small>جدول، قائمة، كود، فقرات</small></div>
+</div>
+</section>
+<footer><div class="wrap"><span><span class="siteName">صانع البرومبت</span> · يعمل عبر <span id="provName"></span></span><span style="display:flex;gap:6px;align-items:center"><svg class="ico" style="width:16px;height:16px"><use href="#i-shield"/></svg>لا خادم ولا تتبع؛ كل بياناتك في متصفحك</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/js/config.js?v=1"></script>
+<script src="assets/js/ai.js?v=1"></script>
+<script src="assets/js/app.js?v=1"></script>
+</body>
+</html>
